@@ -3,3 +3,5 @@ pillow
 SpeechRecognition
 pyaudio
 keyboard
+pystray
+pyttsx3
